@@ -35,8 +35,7 @@ Con la sua architettura modulare, Frequency Antenna Track unisce meccanica di pr
 
 ***
 
-SCHERMATE
-
+![alt](https://github.com/LZ-3D/Frequency-Project/blob/main/IMG20251115112848.jpg)
 
 ***
 ![alt](https://github.com/LZ-3D/Frequency-Project/blob/main/Screenshot%202025-11-15%20120028.png)
